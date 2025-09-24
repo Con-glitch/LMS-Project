@@ -1,0 +1,314 @@
+{
+  "fullTextQuestions": [
+    {
+      "questionText": "What is social engineering in the context of network attacks?",
+      "options": [
+        "A type of brute-force attack",
+        "A psychological scam to trick users into revealing information",
+        "A method of traffic analysis",
+        "A type of rootkit"
+      ],
+      "correctAnswer": "A psychological scam to trick users into revealing information"
+    },
+    {
+      "questionText": "What is a botnet, as defined by the FBI?",
+      "options": [
+        "A type of malware",
+        "A group of compromised hosts controlled by a remote attacker",
+        "A network security protocol",
+        "A type of encryption key"
+      ],
+      "correctAnswer": "A group of compromised hosts controlled by a remote attacker"
+    },
+    {
+      "questionText": "What is the most common use of botnets?",
+      "options": [
+        "Data theft",
+        "File sharing",
+        "Distributed Denial-of-Service (DDoS) attacks",
+        "Remote control of compromised computers"
+      ],
+      "correctAnswer": "Distributed Denial-of-Service (DDoS) attacks"
+    },
+    {
+      "questionText": "What is a rootkit?",
+      "options": [
+        "A type of network firewall",
+        "Software installed to compromise a system and gain escalated privileges",
+        "A type of email virus",
+        "A network traffic analysis tool"
+      ],
+      "correctAnswer": "Software installed to compromise a system and gain escalated privileges"
+    },
+    {
+      "questionText": "What is a brute force attack?",
+      "options": [
+        "A type of social engineering attack",
+        "A hacking method using trial and error to crack passwords",
+        "A method of traffic analysis",
+        "A type of rootkit"
+      ],
+      "correctAnswer": "A hacking method using trial and error to crack passwords"
+    },
+    {
+      "questionText": "What is a dictionary attack?",
+      "options": [
+        "A type of simple brute force attack",
+        "A basic form of brute force hacking testing passwords against a username",
+        "A type of hybrid brute force attack",
+        "A type of reverse brute force attack"
+      ],
+      "correctAnswer": "A basic form of brute force hacking testing passwords against a username"
+    },
+    {
+      "questionText": "What is credential stuffing?",
+      "options": [
+        "A type of phishing attack",
+        "Testing stolen usernames and passwords on other websites",
+        "A method of encrypting data",
+        "A type of DDoS attack"
+      ],
+      "correctAnswer": "Testing stolen usernames and passwords on other websites"
+    },
+    {
+      "questionText": "Which of the following is NOT a motivation for brute force attacks?",
+      "options": [
+        "Exploiting ads or activity data",
+        "Stealing personal data",
+        "Improving network security",
+        "Spreading malware"
+      ],
+      "correctAnswer": "Improving network security"
+    },
+    {
+      "questionText": "What is Hydra?",
+      "options": [
+        "A type of rootkit",
+        "A password-cracking application",
+        "A network traffic analysis tool",
+        "A type of firewall"
+      ],
+      "correctAnswer": "A password-cracking application"
+    },
+    {
+      "questionText": "What is network traffic analysis?",
+      "options": [
+        "A type of brute-force attack",
+        "A method of collecting, storing, and analyzing network traffic",
+        "A type of social engineering",
+        "A type of rootkit"
+      ],
+      "correctAnswer": "A method of collecting, storing, and analyzing network traffic"
+    },
+    {
+      "questionText": "What is a replay attack?",
+      "options": [
+        "An attack that exploits timing differences in cryptographic operations",
+        "An attack that reuses captured network traffic",
+        "A brute-force attack on a network",
+        "A type of buffer overflow attack"
+      ],
+      "correctAnswer": "An attack that reuses captured network traffic"
+    },
+    {
+      "questionText": "What is a side-channel attack?",
+      "options": [
+        "An attack that targets network buffers",
+        "An attack that uses unintended side effects of cryptographic operations",
+        "A type of man-in-the-middle attack",
+        "A brute-force attack on a network"
+      ],
+      "correctAnswer": "An attack that uses unintended side effects of cryptographic operations"
+    },
+    {
+      "questionText": "What is a buffer overflow attack?",
+      "options": [
+        "Writing data to a buffer exceeding its capacity",
+        "A type of man-in-the-middle attack",
+        "A network traffic analysis technique",
+        "A type of social engineering"
+      ],
+      "correctAnswer": "Writing data to a buffer exceeding its capacity"
+    },
+    {
+      "questionText": "What is a Man-in-the-Middle (MitM) attack?",
+      "options": [
+        "An attack that intercepts and potentially modifies communication between two parties",
+        "A type of denial-of-service attack",
+        "A method of password cracking",
+        "A type of rootkit"
+      ],
+      "correctAnswer": "An attack that intercepts and potentially modifies communication between two parties"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Lecture 1",
+      "content": "Page 1 of 12 \n \nSECTION FIVE: ATTACK STRATEGIES \n \nSection five: Attack Strategies;  \n1. Attack strategies \n2. Brute force,  \n3. Traffic analysis,  \n4. Special attack types; buffer overflow, DOS \n \n5.1 Attack Strategies \nAttackers targeting a network can leverage combinations of the various security risks and \nthreats to enact their nefarious plans for vulnerable computers. The least sophisticated attacks \nmight corrupt or delete data, potentially requiring a complete reformatting and reload for \ninfected computers. More sophisticated attacks can produce even less desirable results, \nincluding placing illegal content on targeted computers, exposing protected data, or even \nutilizing the compromised computers to levy attacks against secondary targets. \n \nSocial Engineering \nMany hackers make use of the practice of social engineering, which is a psychological scam, \nintended to get users to reveal information or to provide details useful for a successful \nnetwork attack. Email-borne viruses employ this technique by presenting an innocuously \nnamed viral attachment with email address matching that of a known associate. Spyware and \nother security risks can provide attackers with information that can be used to improve social-\nengineering efforts, such as allowing a phishing attack to mimic a site the user is known to \nfrequent. \n \nBots and Botnets \n“Botnet” is a term used by the FBI to describe a group of compromised hosts controlled by a \nremote attacker, communicating with their creator through Internet Relay Chat (IRC) or other \nanonymous methods of communication, compromised computers can reside quietly for a \nlengthy time until given a command to attack a chosen target. These networks can also be \nused to crack encryption keys and other CPU-demanding tasks, distributing a huge task \namong tens of thousands of personal computers located around the globe. Sometimes referred \nto as zombies, compromised computers (bots) are often traded as coins of the realm among \nhackers seeking access within a particular network. Large botnets are status symbols among \nsome groups, where their originators might fight silent wars against one another using \ncorporate, educational, personal, and even governmental hosts as their playing pieces. \nCompromised bots in secure networks, such as .gov and .mil sites, can often be traded for \nthousands of compromised .edu and .com hosts, all traded by the controlling hacker to \npurchase status, bragging rights, or access to target networks. These transactions occur while \nthe true owners remain unaware that the compromised computers are being bought, sold, and \nused as a weapon against other networks. \nBeyond their value as currency among the various hacker communities, botnets are \ncommonly used in various malicious ways: \n \nI. Distributed–Denial-of-Service attacks: The most common use of botnets is the \nmassed coordinated attack against a target site or address to saturate the target’s \nbandwidth or capability to respond to legitimate connections. These attacks have been \nlevied against high-profile sites through the use of thousands of compromised bots \n\nPage 2 of 12 \n \nscattered around the world. The distributed nature of these attacks makes it more \ndifficult for the target to filter out only the undesirable traffic. \nII. Remote control—Bots provide their controller some measure of control over the \ncompromised computer, allowing the introduction of malicious programs, back doors, \nspyware, or any of the other security risks previously discussed. \nIII. File sharing—Botnets are sometimes used to host contraband files, cracked software \ntitles, audio files, and even entire DVDs that have been ripped and stored on \ncompromised computers with high-bandwidth broadband connections. By replacing \nvalid services on compromised hosts, these bot programs can be configured to serve \nas HTTP or FTP servers that might appear valid to a cursory audit of the network. \n \nCompromised computers in highly secure or limited-access areas are highly valued by \ncontrollers of these botnets, along with computers with high levels of connectivity and large \nstorage capacity. Because of this, commercial targets are commonly identified for attacks to \ncompromise servers and other well-connected computers. Educational sites are also \ncommonly targeted because they are generally comprised of large numbers of relatively new \ncomputers installed in default configurations, connected to wide-bandwidth Internet \nbackbones, and supported by limited numbers of staff that take publicly posted holidays. \n \nRootKits \nRootkits were first documented in the early 1990s. Today they are becoming increasingly \npopular and difficult to detect on networks. A rootkit is a piece of software that can be \ninstalled and hidden on a computer mainly to compromise the system and gain escalated \nprivileges, such as administrative rights. A rootkit is usually installed on a computer when it \nfirst obtains user-level access. The rootkit then enables the attacker to gain root or privileged \naccess to the computer, which can lead to compromise of other machines on the network as \nwell. \n \nRootkits extend the qualities of a Trojan horse or a back door, root kits replace or modify \nelements of the operating system to provide an attacker greater control over compromised \nhosts. These programs can replace or modify the system kernel, system binaries, or other \nelements of the host’s operating system, often allowing an attacker’s later efforts to pass \nunnoticed, provided with stealth and cover by the modified system binaries. \n \nImplementations of root kits can replace common user interface functions, allowing an \nattacker to conceal their implanted services from the Task Manager or to hide files from the \nexplorer interface when a user attempts to check for unexpected files that might reveal the \ncompromise. Rootkits can be used to implant a known master password or other mechanism \nfor bypassing the normal protections of the host computer. \n \nRootkits provide the greatest level of control over a compromised host because they directly \ntarget the basis for all other applications running on a computer. Attackers who can \nsuccessfully deploy a rootkit can be considered to \"own\" the compromised computer at a \nfunctional level to such an extent that only a full reformat-and-reload can be certain to \nremove the damage done. Protection strategies are vital to protect against this level of \ncompromise, where backup and recovery strategies might provide the only path back to a \nfunctional network environment. \n \n\nPage 3 of 12 \n \n5.2 Brute Force Attack Definition \nA brute force attack is a hacking method that uses trial and error to crack passwords, login \ncredentials, and encryption keys. It is a simple yet reliable tactic for gaining unauthorized \naccess to individual accounts and organizations’ systems and networks. The hacker tries \nmultiple usernames and passwords, often using a computer to test a wide range of \ncombinations, until they find the correct login information. \nThe name \"brute force\" comes from attackers using excessively forceful attempts to gain \naccess to user accounts. Despite being an old cyberattack method, brute force attacks are tried \nand tested and remain a popular tactic with hackers. \nTypes of Brute Force Attacks \nThere are various types of brute force attack methods that allow attackers to gain \nunauthorized access and steal user data. \nSimple Brute Force Attacks: A simple brute force attack occurs when a hacker attempts to \nguess a user’s login credentials manually without using any software. This is typically \nthrough standard password combinations or personal identification number (PIN) codes.  \nThese attacks are simple because many people still use weak passwords, such as \n\"password123\" or \"1234,\" or practice poor password etiquette, such as using the same \npassword for multiple websites. Passwords can also be guessed by hackers that do minimal \nreconnaissance work to crack an individual's potential password, such as the name of their \nfavourite sports team. \nDictionary Attacks: A dictionary attack is a basic form of brute force hacking in which the \nattacker selects a target, then tests possible passwords against that individual’s username. The \nattack method itself is not technically considered a brute force attack, but it can play an \nimportant role in a bad actor’s password-cracking process.  \nThe name \"dictionary attack\" comes from hackers running through dictionaries and amending \nwords with special characters and numbers. This type of attack is typically time-consuming \nand has a low chance of success compared to newer, more effective attack methods. \nHybrid Brute Force Attacks: A hybrid brute force attack is when a hacker combines a \ndictionary attack method with a simple brute force attack. It begins with the hacker knowing \na username, then carrying out a dictionary attack and simple brute force methods to discover \nan account login combination.  \nThe attacker starts with a list of potential words, then experiments with character, letter, and \nnumber combinations to find the correct password. This approach allows hackers to discover \npasswords that combine common or popular words with numbers, years, or random \ncharacters, such as \"SanDiego123\" or \"Rover2020.\" \n \n\nPage 4 of 12 \n \nReverse Brute Force Attacks: A reverse brute force attack sees an attacker begin the \nprocess with a known password, which is typically discovered through a network breach. \nThey use that password to search for a matching login credential using lists of millions of \nusernames. Attackers may also use a commonly used weak password, such as \n\"Password123,\" to search through a database of usernames for a match. \nCredential Stuffing: Credential stuffing preys on users’ weak password etiquettes. Attackers \ncollect username and password combinations they have stolen, which they then test on other \nwebsites to see if they can gain access to additional user accounts. This approach is \nsuccessful if people use the same username and password combination or reuse passwords for \nvarious accounts and social media profiles. \nMotivation for Brute Force Attacks \nBrute force hacking requires plenty of patience because it may take months or even years for \nan attacker to successfully crack a password or encryption key. However, the potential \nrewards are huge. \n \n1. Exploit Ads or Activity Data: A hacker may launch a brute force attack on a website or \nmultiple websites to earn financial profit from advertising commission. Common methods \ninclude:  \n1. Placing spam ads on popular websites, which enables the attacker to earn money \nevery time an ad gets clicked or viewed by a visitor. \n2. Rerouting traffic to a legitimate website to illegal commissioned ad sites. \n3. Infecting a website and site visitors with malware, such as spyware, that tracks \nactivity. The data collected is then sold to advertisers without the user’s consent. \n \n2. Steal Personal Data: Hacking into a user’s personal accounts can provide a treasure trove \nof data, from financial details and bank accounts to confidential medical information. Access \nto an account enables an attacker to spoof a person’s identity, steal their money, sell their \ncredentials to third parties, or use the information to launch wider attacks.  \nPersonal data and login credentials can also be stolen through corporate data breaches that see \nattackers gain access to organizations’ sensitive databases. \n \n3. Spread Malware: Brute force attacks are often not personal. A hacker may simply want to \ncreate havoc and showcase their malicious skills. They may do this by spreading malware via \nemail or Short Message Service (SMS) messages, concealing malware within a spoofed \nwebsite designed to look like a legitimate site, or redirecting website visitors to malicious \nsites.  \nBy infecting a user’s computer with malware, the attacker can then work their way into \nconnected systems and networks and launch wider cyberattacks against organizations. \n \n4. Hijack Systems for Malicious Activity: Brute force attacks can play a role for malicious \nactors launching broader attacks using multiple devices, called a botnet. This is typically a \ndistributed denial-of-service (DDoS) attack that aims to overpower the target’s security \ndefenses and systems. \n \n\nPage 5 of 12 \n \n5. Ruin a Company or Website’s Reputation: Brute force attacks are often launched in an \nattempt to steal data from an organization, which not only costs them financially but also \ncauses huge reputational damage. Websites can also be targeted with attacks that infest them \nwith obscene or offensive text and images, thereby denigrating their reputation, which could \nlead to them being taken down. \nBrute Force Attack Tools: Guessing a user’s email or social media website password can be \na time-consuming process, especially if the accounts have strong passwords. To simplify the \nprocess, hackers have developed software and tools to help them crack passwords. \nBrute force attack tools include password-cracking applications, which crack username and \npassword combinations that would be extremely difficult for a person to crack on their own. \nCommonly used brute force attack tools include: \n1. Hydra: Security analysts use the THC-Hydra tool to identify vulnerabilities in client \nsystems. Hydra quickly runs through a large number of password combinations, either \nsimple brute force or dictionary-based. It can attack more than 50 protocols and \nmultiple operating systems. Hydra is an open platform; the security community and \nattackers constantly develop new modules. \n2. Aircrack-ng: A suite of tools that assess Wi-Fi network security to monitor and export \ndata and attack an organization through methods like fake access points and packet \ninjection. \n3. John the Ripper: An open-source password recovery tool that supports hundreds of \ncipher and hash types, including user passwords for macOS, Unix, and Windows, \ndatabase servers, web applications, network traffic, encrypted private keys, and \ndocument files. \n4. L0phtCrack—a tool for cracking Windows passwords. It uses rainbow tables, \ndictionaries, and multiprocessor algorithms. \n5. Hashcat—works on Windows, Linux, and Mac OS. Can perform simple brute force, \nrule-based, and hybrid attacks. \n6. DaveGrohl—an open-source tool for cracking Mac OS. Can be distributed across \nmultiple computers. \n7. Ncrack—a tool for cracking network authentication. It can be used on Windows, \nLinux, and BSD. \nThese types of software can rapidly guess combinations that identify weak passwords and \ncrack multiple computer protocols, wireless modems, and encrypted storage devices. \nA brute force attack can also demand huge amounts of computing power. To combat that, \nhackers have developed hardware solutions that simplify the process, such as combining a \ndevice’s central processing unit (CPU) and graphics processing unit (GPU). Adding the \ncomputing core of the GPU enables a system to process several tasks simultaneously and the \nhackers to crack passwords significantly faster. \n \n \nProtection against brute-force attacks \nOrganizations can strengthen cybersecurity against brute-force attacks by using a \ncombination of strategies, including the following: \ni. Increasing password complexity: This extends the time required to decrypt a \npassword. Implement password manager rules, like minimum passphrase length, \ncompulsory use of special characters, etc.",
+      "questions": [
+        {
+          "questionText": "What is social engineering, as described in the text?",
+          "options": [
+            "A type of brute force attack",
+            "A psychological scam to obtain information for a network attack",
+            "A method for encrypting data",
+            "A type of malware"
+          ],
+          "correctAnswer": "A psychological scam to obtain information for a network attack"
+        },
+        {
+          "questionText": "What is a botnet, according to the FBI?",
+          "options": [
+            "A type of spyware",
+            "A group of compromised hosts controlled by a remote attacker",
+            "A software used to encrypt data",
+            "A type of firewall"
+          ],
+          "correctAnswer": "A group of compromised hosts controlled by a remote attacker"
+        },
+        {
+          "questionText": "Which of the following is NOT a common use of botnets?",
+          "options": [
+            "Distributed Denial-of-Service attacks",
+            "Remote control of compromised computers",
+            "Data encryption",
+            "File sharing of contraband files"
+          ],
+          "correctAnswer": "Data encryption"
+        },
+        {
+          "questionText": "What is a rootkit?",
+          "options": [
+            "A type of network hardware",
+            "A piece of software that hides on a computer to compromise the system",
+            "A type of email virus",
+            "A method of data encryption"
+          ],
+          "correctAnswer": "A piece of software that hides on a computer to compromise the system"
+        },
+        {
+          "questionText": "What is a hybrid brute force attack?",
+          "options": [
+            "A brute force attack that uses only numbers",
+            "A brute force attack that uses only dictionary words",
+            "A combination of a dictionary attack and a simple brute force attack",
+            "A brute force attack that only targets routers"
+          ],
+          "correctAnswer": "A combination of a dictionary attack and a simple brute force attack"
+        }
+      ]
+    },
+    {
+      "title": "Lecture 2",
+      "content": "Page 6 of 12 \n \nii. Limiting failed login attempts: Protect systems and networks by implementing \nrules that lock a user out for a specified amount of time after repeat login \nattempts. \niii. Encrypting and hashing: 256-bit encryption and password hashes exponentially \nincrease the time and computing power required for a brute-force attack. In \npassword hashing, strings are stored in a separate database and hashed so the \nsame password combinations have a different hash value. \niv. Implementing CAPTCHAs: These prevent the use of brute-force attacking tools, \nlike John the Ripper, while still keeping networks, systems and websites \naccessible for humans. \nv. Enacting two-factor authentication. This is a type of multifactor authentication \nthat adds an additional layer of login security by requiring two forms of \nauthentication -- as an example, to sign in to a new Apple device, users need to \nput in their Apple ID along with a six-digit code that is displayed on another one \nof their devices previously marked as trusted. \n \nA good way to secure against brute-force attacks is to use all or a combination of the above \nstrategies. \n \n \nimproving cybersecurity using brute-force attack tools \nBrute-force attack tools are sometimes used to test network security. Some common ones are \nthe following: \ni. Aircrack-ng can be used to test Windows, iOS, Linux and Android. It uses a \ncollection of widely used passwords to attack wireless networks. \nii. Hashcat can be used to strength test Windows, Linux and iOS from brute-force and \nrule-based attacks. \niii. L0phtCrack is used to test Windows system vulnerabilities against rainbow table \nattacks. No longer supported, new owners -- as of summer 2021 -- are exploring open \nsourcing, among other unnamed options for the software. \niv. John the Ripper is a free, open source tool for implementing brute-force and \ndictionary attacks. It is often used by organizations to detect weak passwords and \nimprove network security. \n \nExamples of brute-force attacks \ni. In 2009, Attackers targeted Yahoo accounts using automated password cracking \nscripts on a Yahoo web services-based authentication application thought to be used \nby internet service providers and third-party web applications. \nii. In 2015, threat actors breached nearly 20,000 accounts by making millions of \nautomated brute-force attempts to access Dunkin's mobile app rewards program for \nDD Perks. \niii. In 2017, cybersecurity criminals used brute-force attacks to access the U.K. and \nScottish Parliament internal networks.  \niv. In 2018, brute-force attackers cracked passwords and sensitive information of \nmillions of Cathay Pacific airline passengers. \nv. In 2018, it became known that a Firefox bug exposed the browser's master password \nto brute-force attacks against insufficient Secure Hash Algorithm 1 hashing left \nunfixed for almost nine years. \n\nPage 7 of 12 \n \nvi. In 2021, the National Security Agency warned of brute-force password attacks being \nlaunched from a specially crafted Kubernetes cluster by a unit within Russia's foreign \nintelligence agency. \nvii. In 2021, hackers gained access to T-Mobile testing environments and then used brute-\nforce attacks and other means to hack into other IT servers, including those that \ncontained customer data. \n \n5.3 Traffic Analysis \n \nNetwork traffic analysis is the method of collecting, storing, and analyzing traffic across a \nnetwork. Traffic data is collected in or near real time so that it is possible to have up-to-the-\nsecond information about what is happening. This makes it possible to take action \nimmediately if a problem arises. One can also store this data for historical analysis. \nAdditionally, analyzing network traffic is a valuable part of network monitoring. Networks \ncan become very difficult to manage without knowing what is going across it and what the \nnetwork is actually doing. The other advantages of network traffic analysis include the \nfollowing; \n \ni. Uptime and Availability: A network is useless if it is not available to its users. \nNetwork traffic analysis is needed to know the network’s uptime and availability. If \nnetwork interfaces are down and user traffic cannot pass, uptime is zero. If HTTP \nrequests to certain application services get dropped because their subnet is \nunreachable, availability is zero. Monitoring and analyzing network traffic can help to \nquickly identify these types of problems to start troubleshooting and reduce impacts to \nthe user experience. \n \nii. Visibility: There is need to know what is out there on the network. Visibility into the \nvarious network components is key to resolving problems. It is necessary to know \nwhich devices belong to which network sites and locations before proper \ntroubleshooting. Network traffic analysis helps to discover these devices and their \nlocations. It also helps to build topology diagrams that give the network visibility \nneeded to prevent silos and avoid blind spots. \n \niii. Performance: Knowledge of the performance level of the network is essential. If \ntraffic is moving slowly, nobody will care that it has great uptime. From a user’s point \nof view, it might as well be down. And network downtime is always with adverse \neffects on almost all devices and users. Network traffic analysis helps to identify \nnetwork connections that need upgrading with capacity planning. The information \nprovided can be used to find performance bottlenecks. It can also help one to identify \nnetwork resources that one can decommission, which helps cut IT costs. Reducing the \nrunning cost of IT units is always welcome. \n \niv. Security: Currently, there are several stories about another ransomware attacks. IT \nmanagers and engineers seem at a complete disadvantage, but network traffic analysis \nprovides a fighting chance. With real-time network traffic collection, anomalies can \nbe detected; irrespective of having firewalls, as they are not foolproof. Hackers can \nfind ways to mask their traffic to get around firewall rules. If firewalls are monitored, \n\nPage 8 of 12 \n \nthe firewalls and all the network traffic inside and outside will be visible enough and \nsecurity threats can be easily identified. For instance, perhaps someone fat-fingered an \ninput and enabled an insecure port, collecting all that network traffic will help to \nreveal such before unscrupulous users take advantage of it. \n \nImplementing Network Traffic Analysis \nTo take advantage of network traffic analysis, there is need to practically implement it. The \nfollowing are some ways of implementing network traffic analysis; \n  \n1. Simple Network Management Protocol (SNMP) \nNetwork traffic data was originally collected and analyzed using the SNMP. This was useful \nwhen networks were much less complex and more centralized. While SNMP is still very \nmuch in use today, it is not a standalone solution for proper network traffic analysis. It does \nnot collect enough detail for today’s complex network implementations, such as TCP/UDP \nports and higher-level protocol data. But because of its ubiquitous vendor device support, it’s \nrelatively easy to implement. This makes SNMP an easy choice to start with. \n \n2. Network Probes \nSince SNMP doesn’t collect higher-level protocol details, packet data is often used to help \nsupplement it. One can collect packet data with hardware appliances like network probes and \npacket sniffers. The level of detail from each packet tells not only the IP conversations but \nalso the TCP/UDP ports in use. Collecting this much detail has its own drawbacks, however, \nbecause it makes analysis overwhelming. One can use monitoring tools to help, but they are \nusually on the expensive side due to the storage requirements.  \n \n3. Flow Collection \nNetwork traffic data can also be collected using a flow collector. The network device with a \nflow protocol enabled can export network traffic data for analysis by the collector. This data \nis much more than what SNMP can provide but not as much as what packet data provides. So \nflow collection can be a good middle ground. Flow-based protocols include those such as \nCisco Netflow, its IETF standard equivalent, IP Flow Information Export (IPFIX), and others \nlike Jflow and Cflow. These provide flow records that include IP addresses, subnets, ports, \nand traffic bytes. And one would not collect so much packet data detail that it bloats storage \nspace.  \nWhatever method one chooses, the key is collecting and monitoring in or near real time with \nhistorical data. There is need to know what is happening around the network, if the impact is \ndue to a security breach, for example. However, it is also necessary to be able to go back in \ntime to identify how past performance can affect future performance. Anything less is \nuseless, and it is not in tune with effective and efficient network traffic analysis. \n \nNetwork Traffic Analysis Best Practices \nCollecting the data one needs to properly analyze network traffic can be daunting because of \nthe need to store so much of it, but there are some best practices to follow that may ease the \nburden; \n1. Domain knowledge: Knowing what devices that are expected on the network is \nparamount. If an organisation has preferences for Cisco and Microsoft products, \nexpect to see Cisco routers, access points, and firewalls and Microsoft desktops and \nservers. It is necessary to ensure that some sort of naming convention is in place for \nall devices. Anything showing up in a different format should be a red flag. When \n\nPage 9 of 12 \n \nthings change, knowledge of all devices with an administrative domain helps to \nrespond properly. \n2.  Know the norm:  This has to do with understanding how the network normally \noperates and performs. It usually involves answering such issues as; what’s a typical \nlatency between two office locations? What does network capacity usually look like? \nThe tools can help, but they need time to collect enough data for one to know what is \ntypical and what is not, so one can quickly identify any anomalies. \n3. Continuous evaluation: Complex networks are constantly changing. In the early \ndays, SNMP was enough for on-premises infrastructure. But SNMP, packet data, or \nflow alone is not enough for today’s hybrid cloud infrastructure. One should always \nevaluate what will work best. That includes looking at new network traffic analysis \nmethods and tools. If current methods and tools are not getting the data needed to \nprovide a good user experience, then there is need to re-evaluate the solutions. \n \n5.4 SPECIAL ATTACK TYPES \n \nIn cryptography, the goal of the attacker is to break the secrecy of the encryption and learn \nthe secret message and, even better, the secret key. There are dozens of different types of \nattacks that have been developed against different types of cryptosystems with varying levels \nof effectiveness. Some are easily understandable while others may require an advanced \ndegree in mathematics to comprehend. In special attacks, an attempt is made to discuss some \nof the more common attacks and why they may or may not work against different types of \nciphers. \n \nReplay Attack \nA replay attack is when an attacker replays a valid session between a legitimate user and \nsome form of server. For illustration, let us consider the attacker/eavesdropper to be Eve, \nwhile the legitimate users, sender and receiver, to be Alice and Bob. In this attack, Eve \ncaptures every piece of traffic between the user, Alice, and the server, Bob, during normal \noperation. Later, Eve resends the first piece of traffic and waits for Bob's response before \nsending the next piece, and so on. If Bob does not implement some protection against replay \nattacks, Eve may be able to achieve a valid session with Bob while masquerading as Alice.  \n \nFor example, assume that Alice is buying something from Bob's online store. The entire \ntransaction process is encrypted, but Eve is able to make a copy of each stage of the \ncommunication between Alice and Bob. At the end of Alice's transaction, she has \nsuccessfully purchased one bicycle. Now, Eve can begin to replay Alice's session with Bob. \nFrom Bob's perspective, Eve is actually Alice purchasing another bicycle from his store. Eve \ndoes not need to decrypt any of the traffic to perform a replay attack or even know what is \ngoing on, but she does have the ability to cause issues for Alice by draining her bank account \nor credit card and causing a large number of bicycles to arrive at her residence.  \n \nTo protect against replay attacks, many people who use ciphers in daily life (like Bob's store) \nwill generate a random number to be included in each session. This way, if Bob sends the \nnumber to Alice and Alice sends it back, Bob can check that it is the expected number for the \ngiven session. When Eve attempts to replay Alice's session, she will provide the random \n\nPage 10 of 12 \n \nnumber from Alice's session rather than the number for her replayed session and Bob will \nreject the transaction. \n \nSide-Channel Attacks \nSide-channel attacks are attacks that use unintended side effects of cryptographic operations \nto glean information about the plaintext and/or secret key being processed. In the two types of \nattacks described here, the electrical power used by a computer while performing \nencryption/decryption and the time it takes to perform these operations are used to help \ndetermine the secret key. \n \ni. Power Analysis Attack \nComputers need power to run. The amount of power used and how long the \npower is used for can vary based upon the operations performed. When a \ncryptographic algorithm is being run on a computer, this may reveal \ninformation about the data being processed by the algorithm. An example of a \npower analysis attack on a cryptographic algorithm is Simple Power Analysis \n(SPA) of the RSA algorithm. In the RSA algorithm, the secret key is used as \nthe power in an exponentiation operation. A simple way of performing this \nstep is using the square-and-multiply algorithm. In square-and-multiply, the \nexponent (secret key) is represented in binary and walked through from most \nsignificant bit to least significant bit. If a bit is a zero, the current value is \nsquared. If a bit is a one, the current value is squared and then multiplied by \nthe base. The difference between the operations performed for a zero bit and a \none bit in the secret key makes a side-channel attack on this version of RSA \npossible. Given the power trace of an RSA implementation using square-and-\nmultiply and no protections, it is possible to read the value of the secret key \noff of the image. \n \nii. Timing Attack \nA timing attack on a cryptographic algorithm exploits the fact that the \nalgorithm may take different amounts of time to run with different plaintexts \nor secret keys. An example of a timing attack is the checking of a password \nduring login to a secure system. Unprotected systems will incrementally check \neach character of the password for a match against the stored password and \nreturn failure immediately upon discovering mismatched characters. An \nattacker can try passwords starting with each of the possibilities for the first \ncharacter of the password and select the option with the longest execution time \n(since it is the only case where the second character was also checked). By \nrepeating this process one character at a time, the complete password can be \nbuilt by the attacker. \n \n \nBrute-Force Attack \nThe simplest attack on a cipher is the brute force attack. In this attack, an attacker simply tries \nto decrypt the message with each possible secret key and checks the result of the decryption \nto see if it makes sense. Given enough time and computational resources, this attack is \nguaranteed to work since the true secret key has to be within the set of possible secret keys \nand the attacker will eventually try it and (hopefully) realize that the resulting plaintext is the \ncorrect one. Modern ciphers protect themselves against brute force attacks by using a secret \nkey that is long enough to make guessing all of the possibilities impossible. For example, the",
+      "questions": [
+        {
+          "questionText": "Which of the following is NOT a method to mitigate brute-force attacks?",
+          "options": [
+            "Limiting failed login attempts",
+            "Encrypting and hashing passwords",
+            "Implementing CAPTCHAs",
+            "Using a single, easily guessable password"
+          ],
+          "correctAnswer": "Using a single, easily guessable password"
+        },
+        {
+          "questionText": "What is the purpose of password hashing in security?",
+          "options": [
+            "To store passwords in plain text for easy access",
+            "To speed up login processes",
+            "To store passwords in a way that makes them difficult to crack even if the database is compromised",
+            "To reduce storage space required for passwords"
+          ],
+          "correctAnswer": "To store passwords in a way that makes them difficult to crack even if the database is compromised"
+        },
+        {
+          "questionText": "Which tool is described as a free, open-source tool for implementing brute-force and dictionary attacks, often used to detect weak passwords?",
+          "options": [
+            "Aircrack-ng",
+            "Hashcat",
+            "L0phtCrack",
+            "John the Ripper"
+          ],
+          "correctAnswer": "John the Ripper"
+        },
+        {
+          "questionText": "What type of attack involves an attacker replaying a valid session between a legitimate user and a server?",
+          "options": [
+            "Brute-force attack",
+            "Side-channel attack",
+            "Replay attack",
+            "Timing attack"
+          ],
+          "correctAnswer": "Replay attack"
+        },
+        {
+          "questionText": "Which of the following is a method for implementing network traffic analysis?",
+          "options": [
+            "Using only firewalls",
+            "Simple Network Management Protocol (SNMP)",
+            "Relying solely on user reports",
+            "Ignoring network traffic data"
+          ],
+          "correctAnswer": "Simple Network Management Protocol (SNMP)"
+        }
+      ]
+    },
+    {
+      "title": "Lecture 3",
+      "content": "Page 11 of 12 \n \nlongest available key length of the AES cipher is 256 bits, which means there are 2256 \npossible AES keys. By contrast, there are an estimated 2266 atoms in the observable \nuniverse. Needless to say, no existing computer can search that size of a key space in a \nreasonable amount of time. \n \n \nMan-in-the-Middle Attack \nThe Man-in-the-Middle (MitM) attack assumes that an attacker, Eve, can insert herself in the \ncommunication channel between Alice and Bob, who are trying to talk to one another. When \nAlice sends a message to Bob, Eve intercepts it before it reaches him. In a successful MitM \nattack, Eve can decrypt the intercepted message, read and possibly modify it, and then pass it \non to Bob. To pull off a Man-in-the-Middle attack, Eve typically needs to be able to convince \nAlice that Eve is Bob and Bob that Eve is Alice. Eve will then independently establish a \nseparate secret key with each party and, when a message is moving from Alice to Bob, \ndecrypts using her key for Alice and re-encrypt using her key for Bob. As long as Eve \ncontrols the only communication channel between Alice and Bob, the MitM attack is \nundetectable. \n \n \n5.4.2 Buffer Overflow Attack \n \nA buffer is a space of physical storage memory used to store temporary data while moving \nfrom one place to another. These buffers usually reside in RAM. Computers often use buffers \nto improve performance; most modern hard drives use the benefits of buffering to access data \nefficiently, and many online application services also use buffers. For example, buffers are \noften used during online video streaming to prevent interference. When a video is streamed, \nthe video player simultaneously downloads and stores 20% of the video in a buffer and then \nstreams from that buffer. Therefore, a small reduction in connection speed or rapid service \ninterruption does not affect the performance of the video streaming. \nHowever, buffers contain a certain amount of data that limits it to hold limited data for a \nlimited time as multiple applications use this mechanism of the buffer. Resultantly, a \nsituation arises when further data is pushed into the buffer; such a condition refers to a term \ncalled a buffer overflow. It is a flaw that arises when software that writes data to a buffer \nsurpasses the buffer capacity, resulting in overwriting of neighbouring memory locations. \nThat is, too much information is transmitted to a repository that does not have enough space, \nand this information is gradually replaced by neighbouring repository data. \n \nBuffer overflows can affect all types of software. These are usually informal inputs or failure \nto assign sufficient space for the buffer. If the transaction violates the executable code, the \nprogram can perform variably and result in false results, memory access location errors, or \ncrashes. \nFor example, a buffer for login data can be configured to require an 8-byte username and \npassword to be entered, so if a transaction contains 10 bytes (i.e., 2 bytes more than expected) \ninput, the program can write down excess data over the buffer limit. \n \nHow attackers exploit buffer overflows \nA malicious actor can carefully load custom input into a program, initiating the application to \ntry to store the input in a buffer that is not large enough and overwrite the related portions of \nthe memory. If the memory buffer of the program is definite, a hacker may knowingly \noverwrite spaces that are identified to hold executable code. An attacker could then change \n\nPage 12 of 12 \n \nthis piece of code with its executable piece of code, which could significantly change the way \nprogram works. \n \nFor instance, if the rewritten part of the memory holds a pointer, an object pointing to another \nlocation in the memory, the attacker's code could replace the code that points to the payload. \nThis can shift the control of the entire program to the attacker's code.  \n \nBuffer overflow can occur in web application server services providing static and dynamic \nweb structures, or in the application itself. Users of these products are considered to be at \nhigh risk due to extensive knowledge of buffer overflows in server products. The use of \narchives in various web applications, such as graphics, to generate images increases the \npotential risk of buffers overflowing. \n \nBuffer overflow can be created in the code of individual web applications, and more are \nexpected because web application scanning is not normal. Buffer overflow errors are less \ncommon in some web applications as far fewer malicious actors try to capture and exploit \nsuch errors in a particular application. When a particular application detects it, the ability to \nexploit the error is greatly minimized because the source code of the application and its error \nmessages are not usually available to the hacker. \n \nNote: This course is computer network security. Therefore, the concern is mainly for \nattacks pertaining to network components and users. While, program, language, and \nOS issues form considerable part of the network, they are considered outside the scope \nof the network. \n \nSecondly, students are advised to study details of Denial of Service (DOS) Attacks on \ntheir own.",
+      "questions": [
+        {
+          "questionText": "What is the longest available key length for the AES cipher, and how many possible keys does it represent?",
+          "options": [
+            "128 bits, 2<sup>128</sup> possible keys",
+            "192 bits, 2<sup>192</sup> possible keys",
+            "256 bits, 2<sup>256</sup> possible keys",
+            "512 bits, 2<sup>512</sup> possible keys"
+          ],
+          "correctAnswer": "256 bits, 2<sup>256</sup> possible keys"
+        },
+        {
+          "questionText": "In a Man-in-the-Middle (MitM) attack, what is the attacker's role?",
+          "options": [
+            "To disrupt network communication by flooding the network with traffic",
+            "To intercept and potentially modify messages between two parties",
+            "To gain unauthorized access to a computer system by exploiting vulnerabilities in the software",
+            "To steal sensitive data by infecting a computer with malware"
+          ],
+          "correctAnswer": "To intercept and potentially modify messages between two parties"
+        },
+        {
+          "questionText": "What is a buffer overflow attack?",
+          "options": [
+            "An attack that uses excessive amounts of data to overwhelm a system.",
+            "An attack that uses a virus to corrupt system files.",
+            "An attack that overwrites memory locations by exceeding the capacity of a buffer.",
+            "An attack that exploits weaknesses in network protocols."
+          ],
+          "correctAnswer": "An attack that overwrites memory locations by exceeding the capacity of a buffer."
+        },
+        {
+          "questionText": "How can attackers exploit buffer overflows?",
+          "options": [
+            "By injecting malicious code that overwrites the program's executable code.",
+            "By sending encrypted messages that the system cannot decrypt.",
+            "By using social engineering to trick users into revealing their passwords.",
+            "By exploiting vulnerabilities in network hardware."
+          ],
+          "correctAnswer": "By injecting malicious code that overwrites the program's executable code."
+        },
+        {
+          "questionText": "According to the text, what is a primary concern regarding buffer overflows in web applications?",
+          "options": [
+            "The lack of user awareness about buffer overflow vulnerabilities.",
+            "The difficulty in detecting and preventing buffer overflow attacks.",
+            "The increased risk due to the extensive use of archives and graphics in web applications.",
+            "The high cost of fixing buffer overflow vulnerabilities."
+          ],
+          "correctAnswer": "The increased risk due to the extensive use of archives and graphics in web applications."
+        }
+      ]
+    }
+  ]
+}

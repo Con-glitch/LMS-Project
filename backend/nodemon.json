@@ -1,0 +1,4 @@
+{
+    "ignore": ["temp_*.pdf", "output.json", "output.txt"]
+  }
+  

@@ -1,0 +1,56 @@
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .paper {
+    padding: 2rem;
+  }
+  
+  .title {
+    margin-bottom: 2rem;
+    color: #2c3e50;
+  }
+  
+  .accordion {
+    margin-bottom: 1rem;
+    border-radius: 8px !important;
+    overflow: hidden;
+  }
+  
+  .sectionContent {
+    padding: 1rem;
+  }
+  
+  .contentText {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  
+  .sectionQuestionsTitle {
+    margin: 1.5rem 0 1rem;
+    color: #34495e;
+  }
+  
+  .questionsList {
+    padding-left: 1.5rem;
+  }
+  
+  .questionItem {
+    margin-bottom: 0.8rem;
+    padding: 0.5rem;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+  }
+  
+  .loading, .error {
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+  }
+  
+  .error {
+    color: #e74c3c;
+  }
